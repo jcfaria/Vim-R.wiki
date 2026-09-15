@@ -1,1 +1,1 @@
-Welcome to the Nvim-R wiki!
+Welcome to the Vim-R wiki!
