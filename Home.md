@@ -1,6 +1,4 @@
 Welcome to the Vim-R wiki!
-<<<<<<< HEAD
-=======
 
 Vim-R improves Vim's and Neovim's support for editing R scripts. The plugin's
 own manual is the reference: `:help Vim-R`, or
@@ -31,4 +29,3 @@ by [Jakson Alves de Aquino](https://github.com/jalvesaq), who also wrote most
 of the pages of this wiki. The content of this wiki is under the same licence
 as the plugin's documentation: GPL-2 or later. Users who work exclusively in
 Neovim are advised to consider [R.nvim](https://github.com/R-nvim/R.nvim).
->>>>>>> 76900e4 (Make Home a landing page for the Vim-R wiki)
